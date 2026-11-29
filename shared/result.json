@@ -1,0 +1,32 @@
+{
+  "predicted_class": "seaweed",
+  "confidence": 0.24075256288051605,
+  "probabilities": {
+    "coral": 0.14298132061958313,
+    "open_water": 0.23433180153369904,
+    "rock": 0.15616725385189056,
+    "sand": 0.2257670760154724,
+    "seaweed": 0.24075256288051605
+  },
+  "quality_score": 0.7462059356572956,
+  "quality_metrics": {
+    "color_distance_norm": 0.07695565384583142,
+    "histogram_correlation_norm": 0.507485966801986,
+    "texture_variance_diff_norm": 0.25082680583000183,
+    "edge_density_diff_norm": 0.11237102001905441,
+    "quality_score": 0.7462059356572956
+  },
+  "stealth_score": 75,
+  "stealth_level": "High Stealth",
+  "feedback": "Good adaptation to the current background.",
+  "top1_pattern_path": "shared/top1_pattern.png",
+  "blended_pattern_path": "shared/blended_pattern.png",
+  "camouflaged_submarine_path": "shared/camouflaged_submarine.png",
+  "plain_submarine_path": "shared/plain_submarine.png",
+  "top1_pattern_abs_path": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/shared/top1_pattern.png",
+  "blended_pattern_abs_path": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/shared/blended_pattern.png",
+  "camouflaged_submarine_abs_path": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/shared/camouflaged_submarine.png",
+  "plain_submarine_abs_path": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/shared/plain_submarine.png",
+  "model": "heuristic_fallback",
+  "note": "Course-level game-like proof-of-concept demo, not a real submarine deployment system."
+}

@@ -1,0 +1,19 @@
+{
+  "color_match_weight": 0.5828359402551685,
+  "brightness_match_weight": 7.025630077706069e-17,
+  "texture_match_weight": 0.0,
+  "edge_match_weight": 0.4171640597448315,
+  "method": "non-negative least squares with normalized weights",
+  "target": "pseudo quality constructed from image similarity",
+  "num_background_images": 100,
+  "num_background_pattern_pairs": 200,
+  "mse": 0.07361484203549354,
+  "pearson_correlation": 0.37898188481935163,
+  "feature_order": [
+    "color_match",
+    "brightness_match",
+    "texture_match",
+    "edge_match"
+  ],
+  "pseudo_target_formula": "0.5 * SSIM_like + 0.3 * Color Histogram Similarity + 0.2 * Texture Similarity"
+}

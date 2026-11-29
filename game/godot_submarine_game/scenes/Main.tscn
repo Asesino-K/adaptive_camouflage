@@ -1,0 +1,217 @@
+[gd_scene format=3 uid="uid://8pb6jomabk8e"]
+
+[ext_resource type="Script" uid="uid://d07j4kuhmbgb0" path="res://scripts/Main.gd" id="1_main"]
+[ext_resource type="Script" uid="uid://k1pqntmr4mok" path="res://scripts/Submarine.gd" id="2_submarine"]
+[ext_resource type="Script" uid="uid://ck367g85sjwv5" path="res://scripts/ApiClient.gd" id="3_api"]
+[ext_resource type="Texture2D" uid="uid://cfw0pqqwg0dm2" path="res://assets/submarine_base.png" id="4_submarine_texture"]
+
+[node name="Main" type="Node2D" unique_id=1925833158]
+script = ExtResource("1_main")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1769946715]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 720.0
+stretch_mode = 6
+
+[node name="Submarine" type="Sprite2D" parent="." unique_id=892097762]
+position = Vector2(430, 390)
+scale = Vector2(0.38, 0.38)
+texture = ExtResource("4_submarine_texture")
+script = ExtResource("2_submarine")
+
+[node name="ApiClient" type="Node" parent="." unique_id=382238647]
+script = ExtResource("3_api")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=891204486]
+
+[node name="TopBar" type="PanelContainer" parent="UI" unique_id=1448063965]
+offset_left = 24.0
+offset_top = 18.0
+offset_right = 520.0
+offset_bottom = 76.0
+
+[node name="TopBarMargin" type="MarginContainer" parent="UI/TopBar" unique_id=715206395]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 12
+
+[node name="TitleLabel" type="Label" parent="UI/TopBar/TopBarMargin" unique_id=896676812]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Submarine Camouflage Challenge"
+vertical_alignment = 1
+
+[node name="MissionPanel" type="PanelContainer" parent="UI" unique_id=455840740]
+offset_left = 930.0
+offset_top = 18.0
+offset_right = 1260.0
+offset_bottom = 502.0
+
+[node name="MissionMargin" type="MarginContainer" parent="UI/MissionPanel" unique_id=951203368]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 14
+
+[node name="MissionVBox" type="VBoxContainer" parent="UI/MissionPanel/MissionMargin" unique_id=1705266329]
+layout_mode = 2
+
+[node name="MissionTitle" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox" unique_id=1053443790]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "MISSION HUD"
+
+[node name="StatusLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox" unique_id=1418884170]
+layout_mode = 2
+text = "Status: Mission Active"
+
+[node name="ZoneLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox"]
+layout_mode = 2
+text = "Current Zone: -"
+
+[node name="TimeLeftLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Time Left: 60"
+
+[node name="EnergyLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox"]
+layout_mode = 2
+text = "Energy: 100 / 100"
+
+[node name="EnergyBar" type="ProgressBar" parent="UI/MissionPanel/MissionMargin/MissionVBox"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="DetectionRiskLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox"]
+layout_mode = 2
+text = "Detection Risk: 000 / 100"
+
+[node name="DetectionRiskBar" type="ProgressBar" parent="UI/MissionPanel/MissionMargin/MissionVBox"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+show_percentage = false
+
+[node name="DetectedCountLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox"]
+layout_mode = 2
+text = "Detected Count: 0"
+
+[node name="PredictedLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox" unique_id=252629097]
+layout_mode = 2
+text = "Predicted class: -"
+
+[node name="ConfidenceLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox" unique_id=90975633]
+layout_mode = 2
+text = "Confidence: -"
+
+[node name="StealthScoreLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox" unique_id=259574401]
+layout_mode = 2
+text = "Stealth Score: -"
+
+[node name="StealthLevelLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox" unique_id=869264910]
+layout_mode = 2
+text = "Stealth Level: -"
+
+[node name="ComboLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox"]
+layout_mode = 2
+text = "Combo: -"
+
+[node name="FeedbackLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox" unique_id=177538130]
+layout_mode = 2
+text = "Feedback: Awaiting capture."
+autowrap_mode = 3
+
+[node name="ProbabilitiesLabel" type="Label" parent="UI/MissionPanel/MissionMargin/MissionVBox" unique_id=265741157]
+layout_mode = 2
+text = "Class probabilities will appear here."
+autowrap_mode = 3
+
+[node name="PreviewPanel" type="PanelContainer" parent="UI" unique_id=1863574985]
+offset_left = 930.0
+offset_top = 520.0
+offset_right = 1260.0
+offset_bottom = 700.0
+
+[node name="PreviewMargin" type="MarginContainer" parent="UI/PreviewPanel" unique_id=14378235]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="PreviewVBox" type="VBoxContainer" parent="UI/PreviewPanel/PreviewMargin" unique_id=275752357]
+layout_mode = 2
+
+[node name="PreviewTitle" type="Label" parent="UI/PreviewPanel/PreviewMargin/PreviewVBox" unique_id=986883582]
+layout_mode = 2
+text = "Pattern Preview"
+
+[node name="Top1Preview" type="TextureRect" parent="UI/PreviewPanel/PreviewMargin/PreviewVBox" unique_id=732708112]
+custom_minimum_size = Vector2(302, 48)
+layout_mode = 2
+stretch_mode = 6
+
+[node name="Top1Label" type="Label" parent="UI/PreviewPanel/PreviewMargin/PreviewVBox" unique_id=81646140]
+layout_mode = 2
+text = "Top-1 Pattern"
+
+[node name="BlendedPreview" type="TextureRect" parent="UI/PreviewPanel/PreviewMargin/PreviewVBox" unique_id=289091967]
+custom_minimum_size = Vector2(302, 48)
+layout_mode = 2
+stretch_mode = 6
+
+[node name="BlendedLabel" type="Label" parent="UI/PreviewPanel/PreviewMargin/PreviewVBox" unique_id=1737808368]
+layout_mode = 2
+text = "Probability-blended Pattern"
+
+[node name="ControlsPanel" type="PanelContainer" parent="UI"]
+offset_left = 24.0
+offset_top = 548.0
+offset_right = 374.0
+offset_bottom = 700.0
+
+[node name="ControlsMargin" type="MarginContainer" parent="UI/ControlsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="ControlsLabel" type="Label" parent="UI/ControlsPanel/ControlsMargin"]
+layout_mode = 2
+text = "WASD / Arrow Keys: Move
+Space: Capture & Apply Camouflage
+B: Switch Background
+R: Reset Mission"
+
+[node name="ResultPanel" type="PanelContainer" parent="UI"]
+visible = false
+offset_left = 400.0
+offset_top = 180.0
+offset_right = 880.0
+offset_bottom = 480.0
+
+[node name="ResultMargin" type="MarginContainer" parent="UI/ResultPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
+
+[node name="ResultVBox" type="VBoxContainer" parent="UI/ResultPanel/ResultMargin"]
+layout_mode = 2
+
+[node name="ResultLabel" type="Label" parent="UI/ResultPanel/ResultMargin/ResultVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Mission Complete"
+horizontal_alignment = 1
+vertical_alignment = 1

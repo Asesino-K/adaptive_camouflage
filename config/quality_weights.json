@@ -1,0 +1,24 @@
+{
+  "method": "CRITIC objective weighting",
+  "metrics": {
+    "color_similarity": 0.28211286122611257,
+    "histogram_similarity": 0.1521579753379141,
+    "texture_similarity": 0.24191038846641857,
+    "edge_similarity": 0.32381877496955475
+  },
+  "formula": "C_j = std_j * sum(1 - corr_jk), w_j = C_j / sum(C_j)",
+  "num_background_images": 100,
+  "num_background_pattern_pairs": 200,
+  "metric_std": {
+    "color_similarity": 0.07337816914277391,
+    "histogram_similarity": 0.04220722559080412,
+    "texture_similarity": 0.07104637086576926,
+    "edge_similarity": 0.09680155335475886
+  },
+  "critic_information": {
+    "color_similarity": 0.2265682586634897,
+    "histogram_similarity": 0.12219991447480473,
+    "texture_similarity": 0.19428116545000546,
+    "edge_similarity": 0.26006278355595064
+  }
+}

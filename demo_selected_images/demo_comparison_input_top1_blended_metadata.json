@@ -1,0 +1,22 @@
+{
+  "input_path": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/demo_selected_images/02_coral_typical.jpg",
+  "top1_pattern_path": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/shared/top1_pattern.png",
+  "blended_pattern_path": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/shared/blended_pattern.png",
+  "predicted_class": "seaweed",
+  "top1_probability": 0.24075256288051605,
+  "full_probabilities": {
+    "coral": 0.14298132061958313,
+    "open_water": 0.23433180153369904,
+    "rock": 0.15616725385189056,
+    "sand": 0.2257670760154724,
+    "seaweed": 0.24075256288051605
+  },
+  "blended_top_k_normalized_weights": {
+    "seaweed": 0.3435144011873789,
+    "open_water": 0.3343530283536718,
+    "sand": 0.3221325704589493
+  },
+  "output_main": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/demo_selected_images/demo_comparison_input_top1_blended.png",
+  "output_clean": "/Users/chenyitong/Courses/2026-class/algorithm_analysis_design/adaptive_camouflage/demo_selected_images/demo_comparison_clean.png",
+  "note": "Generated with src.game_api analyze_image. Current Python interpreter may use game_api fallback if torch is unavailable."
+}

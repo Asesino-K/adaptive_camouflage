@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Generated outputs (incl. trained checkpoints, e.g. resnet18_best.pt)
+outputs/
+*.pt
+
+# Godot import cache (regenerated on open)
+.godot/
+
+# Redundant dataset copies (backups / rejected candidates)
+data/raw_dirty_backup/
+data/test_dirty_backup/
+data/train_dirty_backup/
+data/raw_added_rejected/
+data/rejected/
+
+# Xcode user state
+xcuserdata/
+*.xcuserdata
+
+# macOS
+.DS_Store

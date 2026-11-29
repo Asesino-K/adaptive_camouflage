@@ -1,0 +1,272 @@
+﻿severity,class,file,split_copies,reasons,evidence
+复核,coral,data/raw/coral/coral_01.jpg,data/train/coral/coral_01.jpg,非典型环境图/有额外标识,不是完整海底环境场景，或带有4K/HD等非场景文字标识。
+剔除,coral,data/raw/coral/coral_15.jpg,data/train/coral/coral_15.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_16.jpg,data/test/coral/coral_16.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_17.jpg,data/train/coral/coral_17.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_18.jpg,data/test/coral/coral_18.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_20.jpg,data/train/coral/coral_20.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_21.jpg,data/train/coral/coral_21.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_26.jpg,data/train/coral/coral_26.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_29.jpg,data/train/coral/coral_29.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+复核,coral,data/raw/coral/coral_30.jpg,data/train/coral/coral_30.jpg,非典型环境图/有额外标识,不是完整海底环境场景，或带有4K/HD等非场景文字标识。
+剔除,coral,data/raw/coral/coral_34.jpg,data/train/coral/coral_34.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_35.jpg,data/train/coral/coral_35.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_36.jpg,data/train/coral/coral_36.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_37.jpg,data/train/coral/coral_37.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_40.jpg,data/train/coral/coral_40.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_42.jpg,data/train/coral/coral_42.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_43.jpg,data/train/coral/coral_43.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_48.jpg,data/train/coral/coral_48.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_50.jpg,data/train/coral/coral_50.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_55.jpg,data/test/coral/coral_55.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_56.jpg,data/train/coral/coral_56.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_57.jpg,data/train/coral/coral_57.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_58.jpg,data/train/coral/coral_58.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_59.jpg,data/train/coral/coral_59.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_61.jpg,data/train/coral/coral_61.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_62.jpg,data/train/coral/coral_62.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_64.jpg,data/train/coral/coral_64.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_66.jpg,data/train/coral/coral_66.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_67.jpg,data/train/coral/coral_67.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_72.jpg,data/train/coral/coral_72.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_73.jpg,data/train/coral/coral_73.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_75.jpg,data/train/coral/coral_75.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_76.jpg,data/train/coral/coral_76.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_77.jpg,data/train/coral/coral_77.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_79.jpg,data/train/coral/coral_79.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_84.jpg,data/train/coral/coral_84.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_85.jpg,data/train/coral/coral_85.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_90.jpg,data/test/coral/coral_90.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_91.jpg,data/train/coral/coral_91.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_92.jpg,data/train/coral/coral_92.jpg,疑似AI/插画或明显过度合成,颜色和光照过于理想化，鱼/珊瑚边缘和纹理有生成图或插画感，不适合作为真实拍摄训练样本。
+剔除,coral,data/raw/coral/coral_94.jpg,data/train/coral/coral_94.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_95.jpg,data/train/coral/coral_95.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_96.jpg,data/train/coral/coral_96.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_97.jpg,data/train/coral/coral_97.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_98.jpg,data/train/coral/coral_98.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_99.jpg,data/test/coral/coral_99.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,coral,data/raw/coral/coral_100.jpg,data/train/coral/coral_100.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/stock 等水印或版权文字，属于非真实场景覆盖物，会污染CNN特征。
+剔除,open_water,data/raw/open_water/open_water_10.jpg,data/train/open_water/open_water_10.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_20.jpg,data/test/open_water/open_water_20.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_28.jpg,data/train/open_water/open_water_28.jpg,不符合海里开阔水域环境,更像淡水/水族箱/非海洋水下场景，且不是开阔海水环境。
+剔除,open_water,data/raw/open_water/open_water_31.jpg,data/train/open_water/open_water_31.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_32.jpg,data/train/open_water/open_water_32.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+复核,open_water,data/raw/open_water/open_water_33.jpg,data/train/open_water/open_water_33.jpg,清晰度或主体适配度不足,画面偏糊或主体过强，不利于作为开阔水域环境样本。
+剔除,open_water,data/raw/open_water/open_water_41.jpg,data/train/open_water/open_water_41.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_50.jpg,data/train/open_water/open_water_50.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_52.jpg,data/train/open_water/open_water_52.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_53.jpg,data/train/open_water/open_water_53.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_55.jpg,data/train/open_water/open_water_55.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_62.jpg,data/train/open_water/open_water_62.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_64.jpg,data/test/open_water/open_water_64.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_73.jpg,data/train/open_water/open_water_73.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_74.jpg,data/test/open_water/open_water_74.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_79.jpg,data/train/open_water/open_water_79.jpg,不符合海里开阔水域环境,更像淡水/水族箱/非海洋水下场景，且不是开阔海水环境。
+剔除,open_water,data/raw/open_water/open_water_80.jpg,data/train/open_water/open_water_80.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_81.jpg,data/train/open_water/open_water_81.jpg,非真实照片/图表示意,水层或深度分区示意图，不是真实水下摄影。
+剔除,open_water,data/raw/open_water/open_water_82.jpg,data/train/open_water/open_water_82.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+复核,open_water,data/raw/open_water/open_water_84.jpg,data/train/open_water/open_water_84.jpg,清晰度或主体适配度不足,画面偏糊或主体过强，不利于作为开阔水域环境样本。
+剔除,open_water,data/raw/open_water/open_water_85.jpg,data/train/open_water/open_water_85.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_86.jpg,data/test/open_water/open_water_86.jpg,非真实照片/图表示意,水层或深度分区示意图，不是真实水下摄影。
+剔除,open_water,data/raw/open_water/open_water_87.jpg,data/train/open_water/open_water_87.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_93.jpg,data/train/open_water/open_water_93.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+剔除,open_water,data/raw/open_water/open_water_94.jpg,data/train/open_water/open_water_94.jpg,非真实照片/图表示意,水层或深度分区示意图，不是真实水下摄影。
+剔除,open_water,data/raw/open_water/open_water_95.jpg,data/test/open_water/open_water_95.jpg,非真实照片/图表示意,水层或深度分区示意图，不是真实水下摄影。
+剔除,open_water,data/raw/open_water/open_water_98.jpg,data/train/open_water/open_water_98.jpg,不符合海里开阔水域环境,更像淡水/水族箱/非海洋水下场景，且不是开阔海水环境。
+剔除,open_water,data/raw/open_water/open_water_100.jpg,data/test/open_water/open_water_100.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Vecteezy 等水印或版权文字。
+复核,rock,data/raw/rock/rock_03.jpg,data/train/rock/rock_03.jpg,类别不纯/主体不是岩石环境,珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_07.jpg,data/train/rock/rock_07.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_08.jpg,data/train/rock/rock_08.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_09.jpg,data/train/rock/rock_09.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_10.jpg,data/train/rock/rock_10.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_11.jpg,data/train/rock/rock_11.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_13.jpg,data/train/rock/rock_13.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_14.jpg,data/train/rock/rock_14.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_15.jpg,data/train/rock/rock_15.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_16.jpg,data/train/rock/rock_16.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_17.jpg,data/test/rock/rock_17.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_18.jpg,data/test/rock/rock_18.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_19.jpg,data/train/rock/rock_19.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_20.jpg,data/train/rock/rock_20.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_21.jpg,data/train/rock/rock_21.jpg,疑似AI/合成或非自然场景; 类别不纯/主体不是岩石环境,船只、珊瑚、鱼群和水面组合过于拼贴化或商业合成感明显。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_22.jpg,data/train/rock/rock_22.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_24.jpg,data/train/rock/rock_24.jpg,疑似AI/合成或非自然场景; 类别不纯/主体不是岩石环境,船只、珊瑚、鱼群和水面组合过于拼贴化或商业合成感明显。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_25.jpg,data/train/rock/rock_25.jpg,明显商业水印/文字覆盖; 不完全是水下环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 潮间带/半水面/岸上部分占比高，不满足“海里水下环境图片”的严格要求。
+剔除,rock,data/raw/rock/rock_26.jpg,data/train/rock/rock_26.jpg,疑似AI/合成或非自然场景; 类别不纯/主体不是岩石环境,船只、珊瑚、鱼群和水面组合过于拼贴化或商业合成感明显。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_27.jpg,data/test/rock/rock_27.jpg,疑似AI/合成或非自然场景; 类别不纯/主体不是岩石环境,船只、珊瑚、鱼群和水面组合过于拼贴化或商业合成感明显。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_28.jpg,data/train/rock/rock_28.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_29.jpg,data/train/rock/rock_29.jpg,疑似AI/合成或非自然场景,船只、珊瑚、鱼群和水面组合过于拼贴化或商业合成感明显。
+剔除,rock,data/raw/rock/rock_30.jpg,data/train/rock/rock_30.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_31.jpg,data/test/rock/rock_31.jpg,不完全是水下环境,潮间带/半水面/岸上部分占比高，不满足“海里水下环境图片”的严格要求。
+剔除,rock,data/raw/rock/rock_32.jpg,data/train/rock/rock_32.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_33.jpg,data/test/rock/rock_33.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_35.jpg,data/train/rock/rock_35.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_36.jpg,data/train/rock/rock_36.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_38.jpg,data/train/rock/rock_38.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_40.jpg,data/test/rock/rock_40.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_41.jpg,data/train/rock/rock_41.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_42.jpg,data/train/rock/rock_42.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_43.jpg,data/train/rock/rock_43.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_44.jpg,data/train/rock/rock_44.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_46.jpg,data/train/rock/rock_46.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_48.jpg,data/train/rock/rock_48.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_49.jpg,data/train/rock/rock_49.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_50.jpg,data/test/rock/rock_50.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_51.jpg,data/train/rock/rock_51.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_52.jpg,data/train/rock/rock_52.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_53.jpg,data/train/rock/rock_53.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_54.jpg,data/test/rock/rock_54.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_55.jpg,data/train/rock/rock_55.jpg,明显商业水印/文字覆盖; 不完全是水下环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 潮间带/半水面/岸上部分占比高，不满足“海里水下环境图片”的严格要求。
+剔除,rock,data/raw/rock/rock_58.jpg,data/test/rock/rock_58.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_62.jpg,data/train/rock/rock_62.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_63.jpg,data/test/rock/rock_63.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_65.jpg,data/train/rock/rock_65.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_66.jpg,data/train/rock/rock_66.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_67.jpg,data/train/rock/rock_67.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_69.jpg,data/train/rock/rock_69.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_70.jpg,data/train/rock/rock_70.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_71.jpg,data/test/rock/rock_71.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_72.jpg,data/test/rock/rock_72.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_73.jpg,data/train/rock/rock_73.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_76.jpg,data/train/rock/rock_76.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_77.jpg,data/train/rock/rock_77.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_78.jpg,data/train/rock/rock_78.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_79.jpg,data/train/rock/rock_79.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_80.jpg,data/train/rock/rock_80.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_81.jpg,data/train/rock/rock_81.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_83.jpg,data/test/rock/rock_83.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_84.jpg,data/train/rock/rock_84.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_86.jpg,data/train/rock/rock_86.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_88.jpg,data/test/rock/rock_88.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_89.jpg,data/train/rock/rock_89.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_90.jpg,data/train/rock/rock_90.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_92.jpg,data/train/rock/rock_92.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_93.jpg,data/train/rock/rock_93.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_94.jpg,data/train/rock/rock_94.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,rock,data/raw/rock/rock_97.jpg,data/test/rock/rock_97.jpg,明显商业水印/文字覆盖; 类别不纯/主体不是岩石环境,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_98.jpg,data/train/rock/rock_98.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+复核,rock,data/raw/rock/rock_99.jpg,data/test/rock/rock_99.jpg,类别不纯/主体不是岩石环境,珊瑚、鱼类或生物主体占主导，岩石环境特征弱。
+剔除,rock,data/raw/rock/rock_100.jpg,data/train/rock/rock_100.jpg,疑似AI/合成或非自然场景,船只、珊瑚、鱼群和水面组合过于拼贴化或商业合成感明显。
+复核,sand,data/raw/sand/sand_01.jpg,data/train/sand/sand_01.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_03.jpg,data/train/sand/sand_03.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_04.jpg,data/test/sand/sand_04.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_05.jpg,data/test/sand/sand_05.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_07.jpg,data/train/sand/sand_07.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_09.jpg,data/train/sand/sand_09.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_10.jpg,data/train/sand/sand_10.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_13.jpg,data/test/sand/sand_13.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_14.jpg,data/test/sand/sand_14.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_18.jpg,data/train/sand/sand_18.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_19.jpg,data/train/sand/sand_19.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_20.jpg,data/train/sand/sand_20.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_21.jpg,data/train/sand/sand_21.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+剔除,sand,data/raw/sand/sand_22.jpg,data/train/sand/sand_22.jpg,非水下真实环境,分别为绘图、岸边潮池/地表、死鱼静物、岸上剪影，不符合水下真实环境。
+复核,sand,data/raw/sand/sand_23.jpg,data/train/sand/sand_23.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_25.jpg,data/train/sand/sand_25.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+剔除,sand,data/raw/sand/sand_26.jpg,data/train/sand/sand_26.jpg,非水下真实环境,分别为绘图、岸边潮池/地表、死鱼静物、岸上剪影，不符合水下真实环境。
+复核,sand,data/raw/sand/sand_27.jpg,data/test/sand/sand_27.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+剔除,sand,data/raw/sand/sand_28.jpg,data/test/sand/sand_28.jpg,非水下真实环境,分别为绘图、岸边潮池/地表、死鱼静物、岸上剪影，不符合水下真实环境。
+剔除,sand,data/raw/sand/sand_29.jpg,data/test/sand/sand_29.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_30.jpg,data/train/sand/sand_30.jpg,疑似AI/过度合成或滤镜过强,光线、沙纹和珊瑚/鱼群构图过于模板化，真实拍摄可信度低。
+剔除,sand,data/raw/sand/sand_31.jpg,data/test/sand/sand_31.jpg,疑似AI/过度合成或滤镜过强,光线、沙纹和珊瑚/鱼群构图过于模板化，真实拍摄可信度低。
+剔除,sand,data/raw/sand/sand_33.jpg,data/train/sand/sand_33.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_34.jpg,data/train/sand/sand_34.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_35.jpg,data/test/sand/sand_35.jpg,疑似AI/过度合成或滤镜过强,光线、沙纹和珊瑚/鱼群构图过于模板化，真实拍摄可信度低。
+剔除,sand,data/raw/sand/sand_38.jpg,data/train/sand/sand_38.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_42.jpg,data/train/sand/sand_42.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_43.jpg,data/train/sand/sand_43.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_48.jpg,data/train/sand/sand_48.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+复核,sand,data/raw/sand/sand_49.jpg,data/train/sand/sand_49.jpg,清晰度不足或画面浑浊,画面明显模糊、浑浊或细节不足。
+剔除,sand,data/raw/sand/sand_50.jpg,data/train/sand/sand_50.jpg,非水下真实环境,分别为绘图、岸边潮池/地表、死鱼静物、岸上剪影，不符合水下真实环境。
+剔除,sand,data/raw/sand/sand_52.jpg,data/train/sand/sand_52.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_53.jpg,data/train/sand/sand_53.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_57.jpg,data/train/sand/sand_57.jpg,疑似AI/过度合成或滤镜过强,光线、沙纹和珊瑚/鱼群构图过于模板化，真实拍摄可信度低。
+剔除,sand,data/raw/sand/sand_58.jpg,data/train/sand/sand_58.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_59.jpg,data/train/sand/sand_59.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_61.jpg,data/train/sand/sand_61.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_62.jpg,data/train/sand/sand_62.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+复核,sand,data/raw/sand/sand_64.jpg,data/test/sand/sand_64.jpg,清晰度不足或画面浑浊,画面明显模糊、浑浊或细节不足。
+剔除,sand,data/raw/sand/sand_66.jpg,data/train/sand/sand_66.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_68.jpg,data/train/sand/sand_68.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_69.jpg,data/test/sand/sand_69.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_70.jpg,data/train/sand/sand_70.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_72.jpg,data/train/sand/sand_72.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_73.jpg,data/train/sand/sand_73.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+复核,sand,data/raw/sand/sand_75.jpg,data/test/sand/sand_75.jpg,清晰度不足或画面浑浊,画面明显模糊、浑浊或细节不足。
+剔除,sand,data/raw/sand/sand_77.jpg,data/train/sand/sand_77.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_80.jpg,data/train/sand/sand_80.jpg,明显商业水印/文字覆盖; 非环境图或类别不纯,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+剔除,sand,data/raw/sand/sand_83.jpg,data/train/sand/sand_83.jpg,疑似AI/过度合成或滤镜过强,光线、沙纹和珊瑚/鱼群构图过于模板化，真实拍摄可信度低。
+剔除,sand,data/raw/sand/sand_84.jpg,data/train/sand/sand_84.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_85.jpg,data/train/sand/sand_85.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_86.jpg,data/test/sand/sand_86.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_87.jpg,data/train/sand/sand_87.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_88.jpg,data/test/sand/sand_88.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_89.jpg,data/train/sand/sand_89.jpg,明显商业水印/文字覆盖; 非环境图或类别不纯,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。 / 动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+剔除,sand,data/raw/sand/sand_90.jpg,data/train/sand/sand_90.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+复核,sand,data/raw/sand/sand_91.jpg,data/train/sand/sand_91.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+复核,sand,data/raw/sand/sand_92.jpg,data/train/sand/sand_92.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+剔除,sand,data/raw/sand/sand_93.jpg,data/train/sand/sand_93.jpg,疑似AI/过度合成或滤镜过强,光线、沙纹和珊瑚/鱼群构图过于模板化，真实拍摄可信度低。
+剔除,sand,data/raw/sand/sand_94.jpg,data/test/sand/sand_94.jpg,疑似AI/过度合成或滤镜过强,光线、沙纹和珊瑚/鱼群构图过于模板化，真实拍摄可信度低。
+剔除,sand,data/raw/sand/sand_95.jpg,data/train/sand/sand_95.jpg,疑似AI/过度合成或滤镜过强,光线、沙纹和珊瑚/鱼群构图过于模板化，真实拍摄可信度低。
+复核,sand,data/raw/sand/sand_97.jpg,data/test/sand/sand_97.jpg,清晰度不足或画面浑浊,画面明显模糊、浑浊或细节不足。
+复核,sand,data/raw/sand/sand_98.jpg,data/train/sand/sand_98.jpg,非环境图或类别不纯,动物特写、珊瑚/礁石主体或局部微距占主导，沙地环境标签不够纯。
+剔除,sand,data/raw/sand/sand_99.jpg,data/train/sand/sand_99.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+剔除,sand,data/raw/sand/sand_100.jpg,data/train/sand/sand_100.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Dreamstime 等水印或版权文字。
+复核,seaweed,data/raw/seaweed/seaweed_05.jpg,data/train/seaweed/seaweed_05.jpg,类别不纯、非典型或清晰度不足,主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_06.jpg,data/train/seaweed/seaweed_06.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_10.jpg,data/test/seaweed/seaweed_10.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_11.jpg,data/train/seaweed/seaweed_11.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_12.jpg,data/train/seaweed/seaweed_12.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_14.jpg,data/train/seaweed/seaweed_14.jpg,明显商业水印/文字覆盖; 类别不纯、非典型或清晰度不足,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。 / 主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_15.jpg,data/test/seaweed/seaweed_15.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_18.jpg,data/train/seaweed/seaweed_18.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_19.jpg,data/train/seaweed/seaweed_19.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_21.jpg,data/train/seaweed/seaweed_21.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_22.jpg,data/train/seaweed/seaweed_22.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_23.jpg,data/train/seaweed/seaweed_23.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_24.jpg,data/train/seaweed/seaweed_24.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_27.jpg,data/train/seaweed/seaweed_27.jpg,非海里水下环境,显微/黑白图、陆上/水面植物或淡水湿地感明显，不符合海洋水下环境。
+复核,seaweed,data/raw/seaweed/seaweed_30.jpg,data/train/seaweed/seaweed_30.jpg,类别不纯、非典型或清晰度不足,主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_31.jpg,data/test/seaweed/seaweed_31.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_32.jpg,data/train/seaweed/seaweed_32.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_34.jpg,data/train/seaweed/seaweed_34.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_35.jpg,data/train/seaweed/seaweed_35.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_36.jpg,data/train/seaweed/seaweed_36.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_37.jpg,data/train/seaweed/seaweed_37.jpg,非海里水下环境,显微/黑白图、陆上/水面植物或淡水湿地感明显，不符合海洋水下环境。
+剔除,seaweed,data/raw/seaweed/seaweed_38.jpg,data/train/seaweed/seaweed_38.jpg,非海里水下环境,显微/黑白图、陆上/水面植物或淡水湿地感明显，不符合海洋水下环境。
+剔除,seaweed,data/raw/seaweed/seaweed_40.jpg,data/train/seaweed/seaweed_40.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_42.jpg,data/train/seaweed/seaweed_42.jpg,非海里水下环境,显微/黑白图、陆上/水面植物或淡水湿地感明显，不符合海洋水下环境。
+剔除,seaweed,data/raw/seaweed/seaweed_45.jpg,data/train/seaweed/seaweed_45.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_46.jpg,data/train/seaweed/seaweed_46.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+复核,seaweed,data/raw/seaweed/seaweed_49.jpg,data/train/seaweed/seaweed_49.jpg,类别不纯、非典型或清晰度不足,主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_50.jpg,data/train/seaweed/seaweed_50.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_51.jpg,data/train/seaweed/seaweed_51.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_52.jpg,data/train/seaweed/seaweed_52.jpg,非海里水下环境,显微/黑白图、陆上/水面植物或淡水湿地感明显，不符合海洋水下环境。
+剔除,seaweed,data/raw/seaweed/seaweed_53.jpg,data/train/seaweed/seaweed_53.jpg,非海里水下环境,显微/黑白图、陆上/水面植物或淡水湿地感明显，不符合海洋水下环境。
+剔除,seaweed,data/raw/seaweed/seaweed_54.jpg,data/train/seaweed/seaweed_54.jpg,非海里水下环境,显微/黑白图、陆上/水面植物或淡水湿地感明显，不符合海洋水下环境。
+剔除,seaweed,data/raw/seaweed/seaweed_56.jpg,data/test/seaweed/seaweed_56.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_57.jpg,data/test/seaweed/seaweed_57.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_58.jpg,data/train/seaweed/seaweed_58.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_59.jpg,data/train/seaweed/seaweed_59.jpg,明显商业水印/文字覆盖; 类别不纯、非典型或清晰度不足,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。 / 主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_60.jpg,data/train/seaweed/seaweed_60.jpg,非海里水下环境,显微/黑白图、陆上/水面植物或淡水湿地感明显，不符合海洋水下环境。
+剔除,seaweed,data/raw/seaweed/seaweed_65.jpg,data/train/seaweed/seaweed_65.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_66.jpg,data/test/seaweed/seaweed_66.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_67.jpg,data/train/seaweed/seaweed_67.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+复核,seaweed,data/raw/seaweed/seaweed_69.jpg,data/train/seaweed/seaweed_69.jpg,类别不纯、非典型或清晰度不足,主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_71.jpg,data/train/seaweed/seaweed_71.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+复核,seaweed,data/raw/seaweed/seaweed_75.jpg,data/test/seaweed/seaweed_75.jpg,类别不纯、非典型或清晰度不足,主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_77.jpg,data/train/seaweed/seaweed_77.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_78.jpg,data/train/seaweed/seaweed_78.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+复核,seaweed,data/raw/seaweed/seaweed_79.jpg,data/train/seaweed/seaweed_79.jpg,类别不纯、非典型或清晰度不足,主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_80.jpg,data/test/seaweed/seaweed_80.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+复核,seaweed,data/raw/seaweed/seaweed_82.jpg,data/train/seaweed/seaweed_82.jpg,类别不纯、非典型或清晰度不足,主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_84.jpg,data/train/seaweed/seaweed_84.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_86.jpg,data/train/seaweed/seaweed_86.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_88.jpg,data/test/seaweed/seaweed_88.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_90.jpg,data/test/seaweed/seaweed_90.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_93.jpg,data/test/seaweed/seaweed_93.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
+剔除,seaweed,data/raw/seaweed/seaweed_96.jpg,data/train/seaweed/seaweed_96.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_97.jpg,data/train/seaweed/seaweed_97.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_98.jpg,data/train/seaweed/seaweed_98.jpg,疑似AI/插画或过度后期,光束、植被形态、颜色和整体构图有明显生成图/插画/过度后期感。
+剔除,seaweed,data/raw/seaweed/seaweed_99.jpg,data/train/seaweed/seaweed_99.jpg,明显商业水印/文字覆盖; 类别不纯、非典型或清晰度不足,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。 / 主体不是海草/海藻环境，或半水面/远景/暗部导致样本质量不稳。
+剔除,seaweed,data/raw/seaweed/seaweed_100.jpg,data/train/seaweed/seaweed_100.jpg,明显商业水印/文字覆盖,画面中存在 Shutterstock/Alamy/iStock/Getty 等水印或版权文字。
